@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1,web tv
-https://github.com/virtualstargames/zyulw/blob/main/Clic.mp4
+https://github.com/virtualstargames/zyulw/raw/refs/heads/main/Clic.mp4
 #EXTINF:-1,axn
 http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1,test ft
