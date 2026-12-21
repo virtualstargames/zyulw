@@ -3,6 +3,11 @@
 #EXTINF:-1 group-title="CANAL web tv",web tv
 https://github.com/virtualstargames/zyulw/raw/refs/heads/main/Clic.mp4
 
+
+
 #EXTINF:-1 group-title="CANAIS",axn
-http://170.83.16.50/AXN/index.m3u8,test ft
+http://170.83.16.50/AXN/index.m3u8
+
+
+#EXTINF:-1 group-title="CANAL web tv"  ,test ft
 https://raw.githubusercontent.com/virtualstargames/zyulw/refs/heads/main/ft.png
