@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="http://epgontvhdbr.com/,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/vivoplay.xml,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz"
 
-#EXTINF:-1 group-title="CANAL web tv"
-
-,web tv
+#EXTINF:-1 group-title="CANAL web tv",web tv
 https://github.com/virtualstargames/zyulw/raw/refs/heads/main/Clic.mp4
 
 #EXTINF:-1 group-title="CANAIS"
