@@ -1,0 +1,10 @@
+#EXTM3U url-tvg="http://epgontvhdbr.com/,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/vivoplay.xml,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz"
+
+#EXTINF:-1 group-title="CANAIS: CANAL DO USUÁRIO" tvg-logo="https://sanimgcdn.com/u/481046a590814cc8503fa5ae3a233a4a.png",CANAL DO USUÁRIO
+
+#EXTINF:-1,web tv
+https://github.com/virtualstargames/zyulw/raw/refs/heads/main/Clic.mp4
+#EXTINF:-1,axn
+http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1,test ft
+https://raw.githubusercontent.com/virtualstargames/zyulw/refs/heads/main/ft.png
